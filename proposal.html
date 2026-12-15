@@ -236,8 +236,32 @@
   </div>
 </section>
 
+
 <section>
-  <div class="sec-head"><span class="sec-num">04</span><h2>资产：知识卡</h2></div>
+  <div class="sec-head"><span class="sec-num">04</span><h2>现在能跑的样子（v2.1，实测）</h2></div>
+  <p class="sub">2026-12-15 本地实测：单文件 222 KB、零外部依赖、断网双击可跑。下面每一条都能在现场点出来，不是路线图。</p>
+  <div class="grid g4" style="margin:22px 0 26px">
+    <div class="kpi"><div class="v">222 KB</div><div class="l">单文件 · 0 外部依赖 · 断网可跑</div><div class="n">site/index.html</div></div>
+    <div class="kpi"><div class="v">60 / 60</div><div class="l">评测集通过（规则回归）</div><div class="n">Top-1 24/24 · 引用 90/90 · 误拒 0/42</div></div>
+    <div class="kpi"><div class="v">6 + 1</div><div class="l">缺陷场景，外加 1 张模糊图走质量门</div><div class="n">每案 4 条草稿 → 通过 3 · 拦截 1</div></div>
+    <div class="kpi"><div class="v">4</div><div class="l">角色，同一个问题四种颗粒度</div><div class="n">操作工 / 班组长 / 工艺主管 / 外部访客</div></div>
+  </div>
+  <table>
+    <thead><tr><th>能力</th><th>现在就能点</th></tr></thead>
+    <tbody>
+      <tr><td style="white-space:nowrap"><b>诊断主链路</b></td><td>拍照 / 传图 / 语音提问 → 画质校验 → 检索知识卡 → 强制引用校验（4 起草 · 通过 3 · 拦截 1）→ 澄清排序翻转 → 处置单</td></tr>
+      <tr><td style="white-space:nowrap"><b>知识管理</b></td><td>审核台（待审 / 待补 / 待复核 · 工艺卡换版 / 驳回 / 改一版）+ 知识地图（闭环漏斗、原因覆盖表、工艺文件版本）</td></tr>
+      <tr><td style="white-space:nowrap"><b>评测</b></td><td>60 条一键跑分（Top-1 / Top-3 / 引用准确率 / 拒答率 / 误拒率），存基线后逐条对比</td></tr>
+      <tr><td style="white-space:nowrap"><b>交付</b></td><td>处置单打印、一页诊断报告导出、审计日志导出、MCP / HTTP / CLI 契约（设计稿）、企微推送模拟</td></tr>
+      <tr><td style="white-space:nowrap"><b>可信机制</b></td><td>没有 citation 就丢、没依据就拒答并转人工、按角色脱敏、全量审计；工艺卡换版 → 引用它的知识卡自动转待复核</td></tr>
+      <tr><td style="white-space:nowrap"><b>v2.1 新增</b></td><td>反事实解释（为什么不是它 + 翻盘组合）、缺陷图测点标注、同因历史工单时间线、知识卡搜索筛选、结论朗读 + 大字模式、一线异议入口</td></tr>
+    </tbody>
+  </table>
+  <p style="margin-top:14px;font-size:12.5px;color:#6f665f">口径：评测是<b>规则回归</b>，验证规则表与引用链自洽，不代表模型效果；诊断结论来自预置案例 + 规则打分，不是模型现场推理；缺陷图为程序生成仿真图。接真模型是决赛 24 小时里的事。</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">05</span><h2>资产：知识卡</h2></div>
   <div class="grid g2">
     <div>
       <p class="sub">知识卡不是一段文档，是结构化、可校验、可版本化的最小知识单元。它让经验可解释、可审计、可迁移、可进化。</p>
@@ -273,8 +297,8 @@
 </section>
 
 <section>
-  <div class="sec-head"><span class="sec-num">05</span><h2>24 小时，怎么活下来</h2></div>
-  <p class="sub">决赛是 12 月 17–18 日衢州线下 24 小时。赢的不是功能最多的队伍，是第 20 小时还能稳定演示的队伍。所以：<b>H19 之后不再加功能，只修 bug。</b></p>
+  <div class="sec-head"><span class="sec-num">06</span><h2>24 小时，怎么活下来</h2></div>
+  <p class="sub">决赛是 12 月 17–18 日衢州线下 24 小时。到赛前，v2.1 原型已经能完整演示（见上一节）；24 小时主要做三件事：接真模型、校准现场数据、彩排。赢的不是功能最多的队伍，是第 20 小时还能稳定演示的队伍。所以：<b>H19 之后不再加功能，只修 bug。</b></p>
   <div class="timeline">
     <div class="tl"><div class="t">H0–H6</div><h3>地基</h3><p>离线包、三个知识包、schema、检索与强制引用校验。断网也能跑通一条路径。</p></div>
     <div class="tl"><div class="t">H6–H13</div><h3>入口</h3><p>拍照判读 + 拍摄质量校验 + 方言语音 + 主动澄清。模糊照片要被拒并给指引。</p></div>
@@ -285,7 +309,7 @@
 </section>
 
 <section>
-  <div class="sec-head"><span class="sec-num">06</span><h2>价值与商业</h2></div>
+  <div class="sec-head"><span class="sec-num">07</span><h2>价值与商业</h2></div>
   <div class="grid g4">
     <div class="card"><div class="num">UNIT ECONOMICS</div><h3>1.98 万 / 年</h3><p>单条产线年费。避免一次停机事故即回本。</p></div>
     <div class="card"><div class="num">SOM · 龙游</div><h3>约 242 万 / 年</h3><p>61 家 × 平均 2 条产线 × 1.98 万。</p></div>
@@ -317,7 +341,7 @@
 </section>
 
 <section>
-  <div class="sec-head"><span class="sec-num">07</span><h2>路演：三个必须被记住的点</h2></div>
+  <div class="sec-head"><span class="sec-num">08</span><h2>路演：三个必须被记住的点</h2></div>
   <div class="grid g3">
     <div class="card"><div class="num">TRUST</div><h3>有依据才回答，<br>没依据就转人工</h3><p>现场故意问一个没有依据的问题，让系统拒答。</p></div>
     <div class="card"><div class="num">BOUNDARY</div><h3>同一个问题，<br>工人和主管答案不同</h3><p>一分钟的权限对比演示，胜过十分钟架构。</p></div>
